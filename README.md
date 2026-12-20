@@ -61,6 +61,12 @@
 
 `免费 API 额度` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
+## 相关导航
+
+- [awesome-free-ai-api-quota](https://github.com/alexdagunediandr/awesome-free-ai-api-quota) — 免费 AI API 额度导航
+- [awesome-llm-redteam-resources](https://github.com/alexdagunediandr/awesome-llm-redteam-resources) — LLM 红队资源导航
+- [个人主页](https://github.com/alexdagunediandr) · [导航站](https://alexdagunediandr.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
