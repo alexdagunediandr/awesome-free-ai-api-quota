@@ -1,50 +1,70 @@
-# Awesome AI 3D 模型生成导航（国内向）
+# Awesome 免费 AI API 额度导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内用户的 AI 3D 建模、文生 3D、图生 3D 与网格生成项目导航，国产模型优先。
+收集各平台公开的免费 API 额度和免费模型额度，帮助国内用户低门槛试水。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产 3D 生成
+## 国内平台
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 混元 3D | 腾讯混元 3D 生成 | [github.com/Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) |
-| TripoSR | 单图快速生成 3D（VAST 国内团队） | [github.com/VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) |
-| Rodin | 阿里/Deemos 3D 生成 | [hyper3d.ai](https://hyper3d.ai) |
-| Meshy | AI 3D 建模平台 | [www.meshy.ai](https://www.meshy.ai) |
+| 百度千帆 | 百度大模型平台 | [qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com) |
+| 智谱开放平台 | GLM 系列模型 API | [open.bigmodel.cn](https://open.bigmodel.cn) |
+| Kimi 开放平台 | 月之暗面模型 API | [platform.moonshot.cn](https://platform.moonshot.cn) |
+| DeepSeek 开放平台 | DeepSeek 模型 API | [platform.deepseek.com](https://platform.deepseek.com) |
+| 腾讯混元 | 腾讯大模型 API | [cloud.tencent.com/product/hunyuan](https://cloud.tencent.com/product/hunyuan) |
+| Tuomi Token | 新用户注册赠 ¥0.5 体验额度，一个 Key 调 35 个模型 | [tuomi.club](https://tuomi.club) |
+| 硅基流动 SiliconFlow | 国内模型 API 平台，新人活动以官网为准 | [siliconflow.cn](https://siliconflow.cn) |
 
-## 开源模型
+## 海外平台
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| TRELLIS | 微软 3D 资产生成 | [github.com/microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) |
-| threestudio | 3D 生成统一框架 | [github.com/threestudio-project/threestudio](https://github.com/threestudio-project/threestudio) |
+| Cloudflare Workers AI | 免费 Workers AI 额度 | [developers.cloudflare.com/workers-ai](https://developers.cloudflare.com/workers-ai/) |
+| Hugging Face | 模型与 Inference 额度 | [huggingface.co](https://huggingface.co) |
+| GitHub Student Pack | 学生开发者免费权益包 | [education.github.com/pack](https://education.github.com/pack) |
+| GitHub Models | GitHub 提供的模型免费试用 | [github.com/marketplace/models](https://github.com/marketplace/models) |
+| Google AI Studio | Gemini 免费 API 额度 | [aistudio.google.com](https://aistudio.google.com) |
+| OpenRouter | 多模型平台，含免费模型 | [openrouter.ai](https://openrouter.ai) |
+
+## 资源合集与教程
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| free-llm-api-resources | 免费 LLM API 资源合集 | [github.com/cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) |
+| awesome-free-chatgpt | 免费 ChatGPT 资源清单 | [github.com/LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) |
+| Tuomi 配置教程 | OpenAI / Anthropic 协议接入说明 | [tuomi.club/docs](https://tuomi.club/docs) |
+| awesome-chatgpt-prompts | 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+
+## 使用提示
+
+- 以上免费额度与活动以各平台官网实时显示为准，注册前先看规则。
+- 建议把不同用途的 Key 分开，别把 Key 写进公开仓库。
+- 新用户可先注册 [Tuomi Token](https://tuomi.club/register) 领 ¥0.5 体验额度，按量计费不充值也能试。
 
 ## 热门关键词
 
-`AI 3D` `文生 3D` `3D 生成` `3D 建模` `混元 3D` `Hunyuan3D` `TripoSR` `Rodin` `TRELLIS` `网格生成`
+`免费 API 额度` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
